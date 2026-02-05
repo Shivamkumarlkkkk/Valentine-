@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Harshit Chor 🔥</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(270deg,#ff00cc,#3333ff,#00ffcc);
+    background-size:600% 600%;
+    animation:bgmove 8s ease infinite;
+    color:white;
+    text-align:center;
+}
+
+@keyframes bgmove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+h1{
+    color:#ff4444;
+    font-size:2.5rem;
+    text-shadow:0 0 10px black;
+}
+
+p{
+    font-size:1.2rem;
+    margin:20px;
+}
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    background:#ff4444;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 0 15px red;
+}
+
+button:hover{
+    background:#ff0000;
+    transform:scale(1.1);
+}
+
+img{
+    width:250px;
+    border-radius:20px;
+    box-shadow:0 0 20px yellow;
+}
+
+video{
+    width:300px;
+    border-radius:20px;
+    box-shadow:0 0 20px cyan;
+}
+
+.page{
+    display:none;
+}
+
+.active{
+    display:flex;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="container page active" id="page1">
+    <h1>🔥 Welcome to shivam World 🔥</h1>
+    <p>Harshit ek acha ladka hai...<br>
+    Par woh nanga rehtha hai 😎</p>
+    <p>Uska secret dekhna hai?</p>
+    <button onclick="nextPage(2)">Click Here 😂</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="container page" id="page2">
+    <h1>😆 Ye Raha Harshit 😆</h1>
+    <img src="harshit.jpg" alt="Harshit Photo">
+    <p>Ab asli roast ke liye ready?</p>
+    <button onclick="nextPage(3)">Next ➡️</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="container page" id="page3">
+    <h1>Harshit Chamar 🔥</h1>
+
+    <!-- TEXT ABOVE VIDEO -->
+    <p>
+Gaali gaali mein shor hai harshit bhaiya chor hai🤣🤣
+<br><br>
+Harshit itna noisy hai ki Bluetooth speaker bhi sharma jaye 🔊  
+<br><br>
+Fir bhi banda dil ka saaf hai ❤️
+</p>
+
+    <!-- VIDEO -->
+    <video controls>
+        <source src="harshit.mp4" type="video/mp4">
+        Your browser does not support video
+    </video>
+
+    <p>Ye raha proof 😂🔥</p>
+
+    <button onclick="nextPage(1)">Restart 🔁</button>
+</div>
+
+<script>
+function nextPage(n){
+    document.querySelectorAll(".page").forEach(p=>{
+        p.classList.remove("active");
+    });
+    document.getElementById("page"+n).classList.add("active");
+}
+</script>
+
+</body>
+</html>
